@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "layer": 1,
+  "tool": "Ruff",
+  "version": "0.17.6",
+  "source_repository": "astral-sh/ruff",
+  "source_commit": "a7ba68b4919e56b6af949a42b2da38fe4eec67a9",
+  "asset": "ruff-x86_64-unknown-linux-gnu.tar.gz",
+  "url": "https://github.com/astral-sh/ruff/releases/download/0.17.6/ruff-x86_64-unknown-linux-gnu.tar.gz",
+  "sha256": "94b33791f48cd54ab35ad673a443a5c001d3e6d87effeaba9899070b700d45f3",
+  "target_repository": "vixttha/Public-tools",
+  "target_branch": "Ruff",
+  "profile": "Ubuntu x86_64, bounded synthetic smoke; upstream license remains applicable",
+  "state": "No adopter records or credentials",
+  "entrypoint": "smoke.sh"
+}
