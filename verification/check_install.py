@@ -66,6 +66,12 @@ def main():
             dest.write_bytes(git(ROOT, "cat-file", "blob", entry["sha"]))
         commit(fixture)
         assert tree(fixture) == expected
+        # Three compatibility tests read two exact historical upstream commits.
+        # Import only the required public Git objects into the disposable fixture.
+        for revision in ("da61fb92b41f024481b739709757954bdd56ded1", "5c42f75de16f16070280847dd01cb5983400732b"):
+            git(fixture, "fetch", "--no-tags", "--depth=1", "https://github.com/vixttha/Code-Stack.git", revision)
+            assert git(fixture, "rev-parse", "FETCH_HEAD").decode().strip() == revision
+        assert tree(fixture) == expected
         # The upstream foundation suite expects a distribution, not an installed host.
         # Replay unchanged tests against a clean fixture of the exact installed payload.
         command = [sys.executable, "-m", "unittest", "discover", "-s", "tools", "-p", "test_*.py", "-v"]
