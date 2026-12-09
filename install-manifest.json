@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "layer": 1,
+  "tool": "uv",
+  "version": "0.13.13",
+  "source_repository": "astral-sh/uv",
+  "source_commit": "f213d1e48907decaf429002021f5f8a0c282c074",
+  "asset": "uv-x86_64-unknown-linux-gnu.tar.gz",
+  "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz",
+  "sha256": "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9",
+  "target_repository": "vixttha/Public-tools",
+  "target_branch": "uv",
+  "profile": "Ubuntu x86_64, bounded synthetic smoke; upstream license remains applicable",
+  "state": "No adopter records or credentials",
+  "entrypoint": "smoke.sh"
+}
