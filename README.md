@@ -17,6 +17,7 @@ Independent tool workspaces for reproducible, repository-related engineering on 
 | [Provenistem](https://github.com/vixttha/Public-tools/tree/f881d26ac9545799320197cedffb22c8ba2352fe) | 0.0.2.32 | Ideas, features, and project records | not requalified in this expansion |
 | [Veraphify](https://github.com/vixttha/Public-tools/tree/24223c54dcb2740dc9047c845d34dbf8caabdfd8) | 0.0.9 preview | Engineering evidence | not requalified in this expansion |
 | [Lydite-Test-Vault](https://github.com/vixttha/Public-tools/tree/6e669db59ae3aa268d412dbd3d68024fc7ced138) | pinned starter | Test organization | not requalified in this expansion |
+| [Code-Stack](https://github.com/vixttha/Public-tools/tree/16e8b42ae301d4eeca784135ba8cb7b2f286cc16) | 0.0.3.4 | Technology and structure analysis | [Ubuntu passed; Windows pending](https://github.com/vixttha/Public-tools/actions/runs/48281110747) |
 
 ## Use
 
@@ -24,4 +25,4 @@ Clone the individual branch or inspect its pinned installation manifest. For the
 
 No private inputs or credentials in public branches, logs or artifacts. Upstream licenses and notices apply. GitHub Actions usage must be related to the production, testing, deployment or publication of the associated software project. Standard public runner use is free subject to GitHub terms and limits. This catalog does not make private-project jobs free or turn GitHub into a general compute service.
 
-README HQ and Code Stack remain pending upstream distribution/authorization reconciliation. No unrelated tool branch or main is changed by this catalog.
+README HQ remains pending upstream distribution/authorization reconciliation. Code Stack is a scoped owner-authorized installation, not an official distribution or general redistribution grant. No unrelated tool branch or main is changed by this catalog.

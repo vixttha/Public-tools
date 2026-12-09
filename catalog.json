@@ -106,10 +106,25 @@
       "run_id": null,
       "outcome": "not requalified in this expansion",
       "purpose": "Test organization"
+    },
+    {
+      "branch": "Code-Stack",
+      "version": "0.0.3.4",
+      "commit": "16e8b42ae301d4eeca784135ba8cb7b2f286cc16",
+      "run_id": 48281110747,
+      "outcome": "Ubuntu passed; Windows pending",
+      "purpose": "Technology and structure analysis",
+      "verification": {
+        "ubuntu": "success",
+        "windows": "in_progress",
+        "source_commit": "4a94d861e99355f4bc6f809a4190a933b532c65b",
+        "portable_files": 30,
+        "native_regressions_per_successful_os": 51,
+        "authorization": "Scoped owner installation; not official distribution"
+      }
     }
   ],
   "pending": [
-    "README HQ",
-    "Code Stack"
+    "README HQ"
   ]
 }
