@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "tool": "Veraphify",
+  "version": "v0.0.9 preview (main)",
+  "source_repository": "vixttha/Veraphify",
+  "source_commit": "add4a029312c958a5e126990fc49e802c0112c27",
+  "target_repository": "vixttha/Public-tools",
+  "target_branch": "Veraphify",
+  "profile": "MIT CLI and documentation only; imported vault and branding not copied; upstream walkthrough may require its pinned fixture",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "blob": "59f5d2959020374d3b4645f1124666e7a8abdb5a",
+      "mode": "100644"
+    },
+    {
+      "path": "ENGINEERING-LAWS.md",
+      "blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "blob": "1466aeaa07d9f7fd502ca697353b5feace5f4e5a",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "blob": "adeeccc5523b7b44afa5a5060942998a9d952a1a",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/adopter-walkthrough.md",
+      "blob": "7d58ddfdb7aae5d2989b151cd75cb725c16f2f20",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/reuse.md",
+      "blob": "0b2887ea185e4691fe5a074bf206c4dbd60eab5b",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/verification.md",
+      "blob": "0fcd7b13c5050b73ac272d3cc041a503d0683443",
+      "mode": "100644"
+    },
+    {
+      "path": "veraphifiy.mjs",
+      "blob": "49199c8992a2aaa49d58bff789729269da734421",
+      "mode": "100644"
+    }
+  ],
+  "verification": "Runtime verification pending."
+}
