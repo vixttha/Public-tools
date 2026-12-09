@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "layer": 1,
+  "tool": "Actionlint",
+  "version": "v1.7.12",
+  "source_repository": "rhysd/actionlint",
+  "source_commit": "914e7df21a07ef503a81201c76d2b11c789d3fca",
+  "asset": "actionlint_1.7.12_linux_amd64.tar.gz",
+  "url": "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz",
+  "sha256": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
+  "target_repository": "vixttha/Public-tools",
+  "target_branch": "Actionlint",
+  "profile": "Ubuntu x86_64, bounded synthetic smoke; upstream license remains applicable",
+  "state": "No adopter records or credentials",
+  "entrypoint": "smoke.sh"
+}
