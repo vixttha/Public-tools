@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000012",
+  "title": "Optional Agent Runtime Support",
+  "summary": "Offer optional AI runtimes without requiring an AI provider or persistent agent service.",
+  "kind": "integration",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000007",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "OpenClaw and other selected runtimes have explicit prerequisites and bounded qualification.",
+    "Startup evidence is not a claim of live agent execution.",
+    "Open Bot remains a candidate until exact upstream identity, license and runtime requirements are verified."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

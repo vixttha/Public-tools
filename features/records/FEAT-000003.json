@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000003",
+  "title": "Revision-Pinned Tool Installations",
+  "summary": "Retain exact upstream versions and revisions, installation inputs and available artifact integrity data.",
+  "kind": "integration",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Each installed tool records exact source/version and installation revision.",
+    "Verify available content hashes and identify unlocked transitive dependencies.",
+    "Reject or report mismatch rather than silently selecting latest."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000004",
+  "title": "Runner Execution Workflows",
+  "summary": "Provide bounded repeatable workflows for authorized engineering operations on compatible GitHub-hosted runners.",
+  "kind": "workflow",
+  "lifecycle_status": "implemented",
+  "implementation_status": "implemented",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "A pinned workflow successfully runs a repository-related synthetic check on an eligible hosted runner.",
+    "Record actual workflow result against the exact tool revision.",
+    "Do not assume a public repository provides unrestricted compute or private-runner subsidy."
+  ],
+  "testing": {
+    "status": "tested",
+    "outcome": "pass",
+    "refs": [
+      "https://github.com/vixttha/Public-tools/actions/runs/48281110747"
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "implementation",
+      "claim": "Installed Code Stack workflow exercises exact payload and synthetic target on public Ubuntu and Windows.",
+      "source_sha": "16e8b42ae301d4eeca784135ba8cb7b2f286cc16",
+      "source_path": ".github/workflows/code-stack-smoke.yml",
+      "receipt": "https://github.com/vixttha/Public-tools/actions/runs/48281110747"
+    },
+    {
+      "kind": "test",
+      "claim": "Both runner jobs passed 51 regression methods and live CLI checks; scoped workflow evidence only.",
+      "source_sha": "16e8b42ae301d4eeca784135ba8cb7b2f286cc16",
+      "source_path": "verification/check_install.py",
+      "receipt": "https://github.com/vixttha/Public-tools/actions/runs/48281110747"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

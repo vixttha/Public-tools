@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000015",
+  "title": "Project-Native Workspace Execution",
+  "summary": "Execute tools in the authorized project context rather than treating the toolbox as an unrestricted execution host.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000009",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Bind work to target repository/ref and eligible runner context.",
+    "Use least-privilege credentials and bounded project-related operations.",
+    "No private source or sensitive artifacts leak into public jobs."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

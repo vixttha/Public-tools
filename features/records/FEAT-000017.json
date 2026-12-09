@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000017",
+  "title": "Artifact and Result Retrieval",
+  "summary": "Make actual generated reports, files, logs and artifacts available to the authorized operator.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010",
+    "IDEA-000012"
+  ],
+  "acceptance_criteria": [
+    "Associate results with exact source and tool revisions.",
+    "Retrieve and verify a generated artifact from a completed authorized run.",
+    "Handle missing or expired artifacts and avoid exposing secrets."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

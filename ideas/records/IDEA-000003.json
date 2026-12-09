@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000003",
+  "title": "Reusable Runner Execution",
+  "summary": "Use authorized project-related GitHub runners for bounded engineering operations; design portable runtime contracts without assuming persistent machines or free private jobs.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Public-tools revised product vision and subsequent software classification request, 2026-12-09; source discussion summarized without personal information."
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "execution",
+    "runners"
+  ],
+  "benefits": [
+    "Repeatable engineering execution"
+  ],
+  "risks": [
+    "Runner limits, platform restrictions and misuse"
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000009",
+    "IDEA-000010"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing tool catalog provides baseline context, not proof of full idea fulfillment.",
+      "repository": "vixttha/Public-tools",
+      "commit": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "path": "catalog.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-09T13:04:00Z",
+    "reason": "Owner explicitly approved revised standalone product vision and retained idea identities; timestamp recorded at available minute precision. Approval of direction is not authorization to implement or publish."
+  }
+}

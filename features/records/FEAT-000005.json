@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000005",
+  "title": "Independent Execution Environments",
+  "summary": "Prepare isolated runtimes and dependencies without cross-tool or project contamination.",
+  "kind": "capability",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000003"
+  ],
+  "acceptance_criteria": [
+    "Separate temporary tool installs and outputs from unrelated tool state.",
+    "Select supported platform and dependency requirements explicitly.",
+    "Clean up ephemeral resources and avoid credential persistence."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

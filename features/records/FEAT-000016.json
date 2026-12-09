@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000016",
+  "title": "Multi-Tool Execution Pipelines",
+  "summary": "Compose independent tool operations with explicit inputs, outputs and compatibility checks.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate an operation combining at least two independent tools.",
+    "Pass outputs through declared interfaces and verify each step.",
+    "Failure of one step is visible and does not silently claim downstream success."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000008",
+  "title": "Portable Tool Adoption",
+  "summary": "Support selective use of one or more tools or the whole foundation without requiring other ecosystem tools.",
+  "kind": "integration",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "An adopter can select only desired tools and preserve its own repo identity.",
+    "Initialization does not overwrite existing files or state.",
+    "A clean authorized adoption can operate without BNAI, Provenistem or other optional tools."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

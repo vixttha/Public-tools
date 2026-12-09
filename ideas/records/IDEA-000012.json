@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000012",
+  "title": "Result Retrieval and Development Continuity",
+  "summary": "Retain revision-bound result references, reports, logs and authorized artifacts so an agent can resume after a temporary runner terminates.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Public-tools revised product vision and subsequent software classification request, 2026-12-09; source discussion summarized without personal information."
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "workspace",
+    "continuity"
+  ],
+  "benefits": [
+    "Recoverable engineering work"
+  ],
+  "risks": [
+    "Sensitive artifacts, stale refs or retention expiration"
+  ],
+  "related_ideas": [
+    "IDEA-000009",
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing tool catalog provides baseline context, not proof of full idea fulfillment.",
+      "repository": "vixttha/Public-tools",
+      "commit": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "path": "catalog.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-09T13:04:00Z",
+    "reason": "Owner explicitly approved revised standalone product vision and retained idea identities; timestamp recorded at available minute precision. Approval of direction is not authorization to implement or publish."
+  }
+}

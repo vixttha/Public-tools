@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000002",
+  "title": "Dynamic Tool Catalog",
+  "summary": "Discover registered software from extensible records with user-defined categories, multiple labels and queryable capability metadata.",
+  "kind": "capability",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000006",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Discover every valid registered tool without hardcoding its identity in the core.",
+    "Every installed or candidate entry has explicit lifecycle and classification, with multiple categories allowed.",
+    "New category IDs and tool records can be added without a core release; unknown classification is explicit.",
+    "Filter by capability, runtime compatibility, availability and provenance without treating candidates as executable."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

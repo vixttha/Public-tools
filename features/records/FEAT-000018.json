@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000018",
+  "title": "Workspace Continuity and Recovery",
+  "summary": "Retain sufficient durable workspace references to resume engineering work after ephemeral runners terminate.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000009",
+    "IDEA-000012"
+  ],
+  "acceptance_criteria": [
+    "Resume from a recorded source and operation result without assuming a live runner.",
+    "Detect stale or inconsistent refs and unknown outcomes.",
+    "Do not replay destructive operations automatically."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

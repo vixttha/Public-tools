@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000010",
+  "title": "Practical Engineering Operations",
+  "summary": "Perform useful project-related work beyond startup and installation probes.",
+  "kind": "capability",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000010",
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate representative actual engineering operations with synthetic or authorized public project inputs.",
+    "Validate meaningful outputs and record limitations.",
+    "Separate tool functionality from model/provider availability."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

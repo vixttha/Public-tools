@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000013",
+  "title": "Permanent Workspace Branch",
+  "summary": "Provide a persistent Workspace branch for local tool selection, operations and continuity while keeping bootstrap on main.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000009",
+    "IDEA-000012"
+  ],
+  "acceptance_criteria": [
+    "Initialize a Workspace branch idempotently after authorization.",
+    "Keep workspace state distinct from temporary execution and tool source files.",
+    "Recover after interruption without overwriting adopter-owned state."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

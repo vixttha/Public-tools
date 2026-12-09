@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000009",
+  "title": "Human and Agent Capability Discovery",
+  "summary": "Provide a self-contained public repository entry point and practical operation documentation for compatible humans and agents.",
+  "kind": "capability",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Main contains sufficient bootstrap and discovery instructions.",
+    "A compatible authorized agent can identify and choose tools using repository URL alone.",
+    "Document permission, platform and runtime limitations before execution."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000007",
+  "title": "Optional Agent Runtime Availability",
+  "summary": "Offer optional AI runtime packages such as OpenClaw and requested Open Bot candidates without mandatory models, services or multi-agent orchestration.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Public-tools revised product vision and subsequent software classification request, 2026-12-09; source discussion summarized without personal information."
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "ai",
+    "optional-integration"
+  ],
+  "benefits": [
+    "Optional agent-oriented tools"
+  ],
+  "risks": [
+    "Credentials, persistent services, identity ambiguity or provider cost"
+  ],
+  "related_ideas": [
+    "IDEA-000004",
+    "IDEA-000010"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing tool catalog provides baseline context, not proof of full idea fulfillment.",
+      "repository": "vixttha/Public-tools",
+      "commit": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "path": "catalog.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-09T13:04:00Z",
+    "reason": "Owner explicitly approved revised standalone product vision and retained idea identities; timestamp recorded at available minute precision. Approval of direction is not authorization to implement or publish."
+  }
+}

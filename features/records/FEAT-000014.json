@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000014",
+  "title": "Dynamic Tool Selection and Preparation",
+  "summary": "Prepare only selected compatible tools at execution time using registered install operations.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000008",
+    "IDEA-000009",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Resolve selected tool and exact revision from the registry.",
+    "Install only requested tools and explicit dependencies.",
+    "Refuse unsupported environments or untrusted operations before execution."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

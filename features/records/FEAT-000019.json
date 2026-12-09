@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000019",
+  "title": "Universal Automatic Bootstrap",
+  "summary": "Initialize forked, templated or authorized empty repositories from a self-contained default branch.",
+  "kind": "workflow",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "Demonstrate setup from a default-branch-only fork or template after required Actions authorization.",
+    "Demonstrate setup in an authorized empty repository given the public URL.",
+    "Bootstrap is idempotent and does not overwrite existing work.",
+    "No required paid service or ecosystem-specific runtime."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

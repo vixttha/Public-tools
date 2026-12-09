@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000007",
+  "title": "Licensing and Distribution Preservation",
+  "summary": "Keep software license and authorization boundaries distinct from the Public-tools core distribution.",
+  "kind": "capability",
+  "lifecycle_status": "in_progress",
+  "implementation_status": "in_progress",
+  "idea_ids": [
+    "IDEA-000004",
+    "IDEA-000005"
+  ],
+  "acceptance_criteria": [
+    "Every distributed package has applicable license and source provenance recorded.",
+    "Owner-scoped or restricted tools are excluded from universal auto-install unless authorized.",
+    "Core distribution terms are explicitly approved and preserve third-party rights."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [
+    {
+      "kind": "audit",
+      "claim": "Existing inventory provides partial foundation; this broader capability has not met all acceptance criteria.",
+      "source_sha": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "source_path": "catalog.json",
+      "receipt": "https://github.com/vixttha/Public-tools/blob/490e51be361dc473f7878d0ba77218f6b5d665ca/catalog.json"
+    }
+  ],
+  "release_membership": "NOT_ASSERTED"
+}

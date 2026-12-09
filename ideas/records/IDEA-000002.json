@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000002",
+  "title": "Independent Modular Tool Installations",
+  "summary": "Support independently versioned and replaceable tools, using dedicated branches where useful without requiring branch-per-tool for extensions.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner-approved Public-tools revised product vision and subsequent software classification request, 2026-12-09; source discussion summarized without personal information."
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "tool-library",
+    "modularity"
+  ],
+  "benefits": [
+    "Isolated upgrades and independent tool lifecycles"
+  ],
+  "risks": [
+    "Incompatible dependencies or excessive branch count"
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000008"
+  ],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Existing tool catalog provides baseline context, not proof of full idea fulfillment.",
+      "repository": "vixttha/Public-tools",
+      "commit": "490e51be361dc473f7878d0ba77218f6b5d665ca",
+      "path": "catalog.json"
+    }
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-09T13:04:00Z",
+    "reason": "Owner explicitly approved revised standalone product vision and retained idea identities; timestamp recorded at available minute precision. Approval of direction is not authorization to implement or publish."
+  }
+}

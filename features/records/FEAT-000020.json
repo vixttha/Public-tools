@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000020",
+  "title": "Open Tool Registration and Extension",
+  "summary": "Allow users to add independent programs and custom classifications through a versioned registration contract without core changes.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000004",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Add a valid previously unknown tool and category without changing core code.",
+    "Reject malformed registrations, duplicate stable IDs and unsafe executable paths.",
+    "Support many registrations without installing or running all tools; no artificial fixed tool count.",
+    "Distinguish declared metadata, authorization, runtime compatibility and actual verification."
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}
