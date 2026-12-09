@@ -14,7 +14,7 @@ Independent tool workspaces for reproducible, repository-related engineering on 
 | [Ruff](https://github.com/vixttha/Public-tools/tree/271be1a661dcb6629814f4a20cba432f75aad2a6) | 0.17.6 | Python linting and formatting | [success](https://github.com/vixttha/Public-tools/actions/runs/48279718098) |
 | [uv](https://github.com/vixttha/Public-tools/tree/7438506052a2a4b56b09fa097a0582de8202e670) | 0.13.13 | Python environments | [success](https://github.com/vixttha/Public-tools/actions/runs/48279875272) |
 | [Pandoc](https://github.com/vixttha/Public-tools/tree/b2ebdcdfb2babae5a620fef30cc0af639d6e56ea) | 3.14 | Document conversion | [success](https://github.com/vixttha/Public-tools/actions/runs/48279908195) |
-| [Provenistem](https://github.com/vixttha/Public-tools/tree/f2f43b4e9a76f3db7d6c12ee69c5315e558f1651) | 0.0.2.32 | Ideas, features, and project records | not requalified in this expansion |
+| [Provenistem](https://github.com/vixttha/Public-tools/tree/c1a9145b203f6a6e7d803535cde0aecdbc72a593) | 0.0.2.32 | Ideas, features, and project records | not requalified in this expansion |
 | [Veraphify](https://github.com/vixttha/Public-tools/tree/24223c54dcb2740dc9047c845d34dbf8caabdfd8) | 0.0.9 preview | Engineering evidence | not requalified in this expansion |
 | [Lydite-Test-Vault](https://github.com/vixttha/Public-tools/tree/6e669db59ae3aa268d412dbd3d68024fc7ced138) | pinned starter | Test organization | not requalified in this expansion |
 | [Code-Stack](https://github.com/vixttha/Public-tools/tree/16e8b42ae301d4eeca784135ba8cb7b2f286cc16) | 0.0.3.4 | Technology and structure analysis | [Ubuntu and Windows passed](https://github.com/vixttha/Public-tools/actions/runs/48281110747) |
@@ -29,7 +29,7 @@ README HQ remains pending upstream distribution/authorization reconciliation. Co
 
 ## Product direction and software classification
 
-The owner-approved product vision and three pillars are recorded in [Provenistem](https://github.com/vixttha/Public-tools/tree/f2f43b4e9a76f3db7d6c12ee69c5315e558f1651). The default-branch bootstrap and Workspace are design work, not delivered functionality. The current catalog retains 14 installed tools, classifies each by primary and optional secondary categories, capability tags and software kind, and separates 16 future candidates from installed software. README HQ remains separately pending authorization. The initial category vocabulary is extensible; the actual dynamic registry and extension engine are not implemented yet.
+The owner-approved product vision and three pillars are recorded in [Provenistem](https://github.com/vixttha/Public-tools/tree/c1a9145b203f6a6e7d803535cde0aecdbc72a593). The default-branch bootstrap and Workspace are design work, not delivered functionality. The current catalog retains 14 installed tools, classifies each by primary and optional secondary categories, capability tags and software kind, and separates 16 future candidates from installed software. README HQ remains separately pending authorization. The initial category vocabulary is extensible; the actual dynamic registry and extension engine are not implemented yet.
 
 | Installed tool | Primary category | Secondary categories |
 |---|---|---|
