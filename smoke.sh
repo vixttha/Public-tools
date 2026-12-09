@@ -10,5 +10,8 @@ exe=$(find "$work/extracted" -type f -name 'shellcheck' -print -quit)
 test -n "$exe"
 chmod u+x "$exe"
 "$exe" --version
-printf '#!/bin/sh\nprintf "%s\\n" hello\n' > "$work/sample.sh"
+cat > "$work/sample.sh" <<'FIXTURE'
+#!/bin/sh
+printf '%s\n' hello
+FIXTURE
 "$exe" "$work/sample.sh"
