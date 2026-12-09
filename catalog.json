@@ -388,6 +388,30 @@
       {
         "id": "uncategorized",
         "label": "Uncategorized"
+      },
+      {
+        "id": "language-models",
+        "label": "Language models"
+      },
+      {
+        "id": "coding-models",
+        "label": "Coding models"
+      },
+      {
+        "id": "vision-models",
+        "label": "Vision and multimodal models"
+      },
+      {
+        "id": "embedding-models",
+        "label": "Embedding models"
+      },
+      {
+        "id": "speech-models",
+        "label": "Speech and audio models"
+      },
+      {
+        "id": "model-runtimes",
+        "label": "AI inference runtimes"
       }
     ],
     "rules": [
@@ -640,6 +664,336 @@
       "identity_status": "unconfirmed; multiple projects share this name",
       "installation_status": "not installed",
       "notes": "Owner requested Open Bot addition; likely open.bot by CopilotKit, pending exact identity and runtime/license review. No persistent service execution on hosted runners."
+    },
+    {
+      "id": "qwen3-0-6b",
+      "name": "Qwen3 0.6B",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "language-models",
+        "secondary": [
+          "ai-agents"
+        ],
+        "tags": [
+          "text-generation",
+          "classification",
+          "structured-extraction"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF",
+      "model_profile": {
+        "parameter_scale": "0.6B",
+        "artifact_format": "GGUF quantized, exact file TBD",
+        "runtime_candidate": "llama.cpp",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "first",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Simple classification and structured metadata extraction; assess JSON validity and known labels."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "qwen3-1-7b",
+      "name": "Qwen3 1.7B",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "language-models",
+        "secondary": [
+          "ai-agents"
+        ],
+        "tags": [
+          "text-generation",
+          "summarization"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF",
+      "model_profile": {
+        "parameter_scale": "1.7B",
+        "artifact_format": "GGUF quantized, exact file TBD",
+        "runtime_candidate": "llama.cpp",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "next",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Bounded summarization and structured output on synthetic project documentation."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "qwen2-5-coder-1-5b",
+      "name": "Qwen2.5-Coder 1.5B Instruct",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "coding-models",
+        "secondary": [
+          "code-intelligence"
+        ],
+        "tags": [
+          "code-generation",
+          "code-explanation"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+      "model_profile": {
+        "parameter_scale": "1.5B",
+        "artifact_format": "GGUF quantized, exact file TBD",
+        "runtime_candidate": "llama.cpp",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "first",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Small synthetic coding tasks, compile/test outputs without executing unreviewed generated code."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "qwen3-5-2b",
+      "name": "Qwen3.5 2B",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "vision-models",
+        "secondary": [
+          "language-models"
+        ],
+        "tags": [
+          "visual-question-answering",
+          "text-generation"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/Qwen/Qwen3.5-2B",
+      "model_profile": {
+        "parameter_scale": "2B",
+        "artifact_format": "CPU-friendly quantized conversion and matching vision projector TBD",
+        "runtime_candidate": "llama.cpp or compatible pinned runtime",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "next",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Known-answer screenshots and text questions; verify exact conversion and projector provenance."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "smolvlm2-500m",
+      "name": "SmolVLM2 500M Video Instruct",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "vision-models",
+        "secondary": [
+          "multimedia"
+        ],
+        "tags": [
+          "image-captioning",
+          "visual-question-answering",
+          "short-video-understanding"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+      "model_profile": {
+        "parameter_scale": "500M",
+        "artifact_format": "Compatible quantized or safetensors distribution TBD",
+        "runtime_candidate": "llama.cpp compatible multimodal build or CPU Transformers",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "first",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Synthetic screenshot/object fixtures; short sampled frames only, measure memory and latency."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "florence-2-base",
+      "name": "Florence-2 Base",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "vision-models",
+        "secondary": [
+          "image-processing"
+        ],
+        "tags": [
+          "object-detection",
+          "captioning",
+          "ocr"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/microsoft/Florence-2-base",
+      "model_profile": {
+        "parameter_scale": "230M nominal",
+        "artifact_format": "Reviewed safe weights and compatible runtime TBD",
+        "runtime_candidate": "CPU Transformers or ONNX Runtime if verified export available",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "next",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Known synthetic image labels, bounding boxes and text; no unreviewed remote model code."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "vit-base-patch16-224",
+      "name": "ViT Base Patch16 224",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "vision-models",
+        "secondary": [
+          "image-processing"
+        ],
+        "tags": [
+          "image-classification"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/google/vit-base-patch16-224",
+      "model_profile": {
+        "parameter_scale": "base",
+        "artifact_format": "Safetensors or verified ONNX export TBD",
+        "runtime_candidate": "CPU Transformers or ONNX Runtime",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "next",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Known labeled image fixtures; not general screenshot reasoning."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "all-minilm-l6-v2",
+      "name": "all-MiniLM-L6-v2",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "embedding-models",
+        "secondary": [
+          "data-processing"
+        ],
+        "tags": [
+          "semantic-search",
+          "text-embeddings"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "model_profile": {
+        "parameter_scale": "22M nominal",
+        "artifact_format": "Official ONNX export, exact file TBD",
+        "runtime_candidate": "ONNX Runtime",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "first",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Rank relevant synthetic repository documentation above irrelevant passages."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "whisper-tiny",
+      "name": "Whisper Tiny",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "speech-models",
+        "secondary": [
+          "multimedia"
+        ],
+        "tags": [
+          "speech-to-text",
+          "transcription"
+        ],
+        "kind": "model"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://huggingface.co/openai/whisper-tiny",
+      "model_profile": {
+        "parameter_scale": "39M nominal",
+        "artifact_format": "Verified whisper.cpp conversion or safe CPU weights TBD",
+        "runtime_candidate": "whisper.cpp or CPU Transformers",
+        "hardware_target": "standard public Ubuntu x64 CPU",
+        "qualification_order": "first",
+        "revision": null,
+        "artifact_sha256": null,
+        "license_status": "review exact distribution and applicable terms before installation",
+        "test_objective": "Short synthetic or public licensed audio transcript with known expected words."
+      },
+      "installation_status": "not installed"
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "model-runtimes",
+        "secondary": [
+          "runtime-management"
+        ],
+        "tags": [
+          "gguf-inference",
+          "cpu-inference",
+          "multimodal-inference"
+        ],
+        "kind": "runtime"
+      },
+      "source_candidate": "https://github.com/ggml-org/llama.cpp",
+      "verification_scope": "unverified",
+      "installation_status": "not installed"
+    },
+    {
+      "id": "onnx-runtime",
+      "name": "ONNX Runtime",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "model-runtimes",
+        "secondary": [
+          "runtime-management"
+        ],
+        "tags": [
+          "onnx-inference",
+          "cpu-inference"
+        ],
+        "kind": "runtime"
+      },
+      "source_candidate": "https://github.com/microsoft/onnxruntime",
+      "verification_scope": "unverified",
+      "installation_status": "not installed"
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "whisper.cpp",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "model-runtimes",
+        "secondary": [
+          "runtime-management"
+        ],
+        "tags": [
+          "speech-inference",
+          "cpu-inference"
+        ],
+        "kind": "runtime"
+      },
+      "source_candidate": "https://github.com/ggml-org/whisper.cpp",
+      "verification_scope": "unverified",
+      "installation_status": "not installed"
     }
   ],
   "pending_classification": [
@@ -667,5 +1021,23 @@
     ],
     "standalone": true,
     "bnai_required": false
+  },
+  "model_library_design": {
+    "status": "candidate expansion only; no model installed",
+    "related_features": [
+      "FEAT-000002",
+      "FEAT-000010",
+      "FEAT-000014",
+      "FEAT-000020"
+    ],
+    "principles": [
+      "Optional models and runtimes are separate registry entries; no mandatory provider or additional agent.",
+      "Select only required model, exact reviewed revision and artifact hash; weights downloaded on demand from authorized sources rather than committed to Git.",
+      "CPU-first bounded repository-related engineering; no persistent serving, unrestricted inference, private data or runner billing bypass.",
+      "Use safe formats, no unreviewed remote code or pickle execution, no credentials for public artifacts.",
+      "Record exact runtime and model pins, RAM, disk, elapsed time, task-quality metrics and actual verification scope; passing startup alone does not establish reliability."
+    ],
+    "qualification_reference": "https://docs.github.com/en/actions/reference/runners/github-hosted-runners",
+    "usage_reference": "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
   }
 }

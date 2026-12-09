@@ -29,7 +29,7 @@ README HQ remains pending upstream distribution/authorization reconciliation. Co
 
 ## Product direction and software classification
 
-The owner-approved product vision and three pillars are recorded in [Provenistem](https://github.com/vixttha/Public-tools/tree/b857dd390e0c143a93603081b14512ed826ea176). The default-branch bootstrap and Workspace are design work, not delivered functionality. The current catalog retains 14 installed tools, classifies each by primary and optional secondary categories, capability tags and software kind, and separates 16 future candidates from installed software. README HQ remains separately pending authorization. The initial category vocabulary is extensible; the actual dynamic registry and extension engine are not implemented yet.
+The owner-approved product vision and three pillars are recorded in [Provenistem](https://github.com/vixttha/Public-tools/tree/b857dd390e0c143a93603081b14512ed826ea176). The default-branch bootstrap and Workspace are design work, not delivered functionality. The current catalog retains 14 installed tools, classifies each by primary and optional secondary categories, capability tags and software kind, and separates 28 future candidates from installed software. README HQ remains separately pending authorization. The initial category vocabulary is extensible; the actual dynamic registry and extension engine are not implemented yet.
 
 | Installed tool | Primary category | Secondary categories |
 |---|---|---|
@@ -70,3 +70,24 @@ The owner-approved product vision and three pillars are recorded in [Provenistem
 | Open Bot | AI agents and runtimes |
 
 Open Bot is tentatively associated with [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot); exact identity is unconfirmed. No executable installation or runtime compatibility is asserted. All candidate classification is preliminary.
+
+## Optional AI model and inference runtime candidates
+
+Nine model candidates and three CPU inference runtime candidates, all uninstalled and unqualified. These extend the existing registration/capability design; no additional agent, provider or runtime is mandatory. Models are optional data artifacts, with separate runtime dependencies and exact revision/hash/rights checks before adoption. No weights committed. Use only bounded engineering jobs associated with an authorized software project, not general inference hosting. See [runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) and [GitHub terms](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features).
+
+| Candidate | Category | Source |
+|---|---|---|
+| Qwen3 0.6B | Language models | [Upstream](https://huggingface.co/Qwen/Qwen3-0.6B-GGUF) |
+| Qwen3 1.7B | Language models | [Upstream](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF) |
+| Qwen2.5-Coder 1.5B Instruct | Coding models | [Upstream](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF) |
+| Qwen3.5 2B | Vision and multimodal models | [Upstream](https://huggingface.co/Qwen/Qwen3.5-2B) |
+| SmolVLM2 500M Video Instruct | Vision and multimodal models | [Upstream](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) |
+| Florence-2 Base | Vision and multimodal models | [Upstream](https://huggingface.co/microsoft/Florence-2-base) |
+| ViT Base Patch16 224 | Vision and multimodal models | [Upstream](https://huggingface.co/google/vit-base-patch16-224) |
+| all-MiniLM-L6-v2 | Embedding models | [Upstream](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) |
+| Whisper Tiny | Speech and audio models | [Upstream](https://huggingface.co/openai/whisper-tiny) |
+| llama.cpp | AI inference runtimes | [Upstream](https://github.com/ggml-org/llama.cpp) |
+| ONNX Runtime | AI inference runtimes | [Upstream](https://github.com/microsoft/onnxruntime) |
+| whisper.cpp | AI inference runtimes | [Upstream](https://github.com/ggml-org/whisper.cpp) |
+
+First qualification set: Qwen3 0.6B, Qwen2.5-Coder 1.5B, SmolVLM2 500M, all-MiniLM-L6-v2, Whisper Tiny and their selected runtimes. No CPU timings, task accuracy or resource usage have been measured yet.
