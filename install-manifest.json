@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "layer": 1,
+  "tool": "ast-grep",
+  "version": "0.51.3",
+  "source_repository": "ast-grep/ast-grep",
+  "source_commit": "22d84c44939dd93a128d2b29fd860563d86d4d92",
+  "asset": "app-x86_64-unknown-linux-gnu.zip",
+  "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-unknown-linux-gnu.zip",
+  "sha256": "22803eb0c5bf83164fb7fd76d4721d355ecf0c8466ef47342c1ec7d80897ca47",
+  "target_repository": "vixttha/Public-tools",
+  "target_branch": "ast-grep",
+  "profile": "Ubuntu x86_64, bounded synthetic smoke; upstream license remains applicable",
+  "state": "No adopter records or credentials",
+  "entrypoint": "smoke.sh"
+}
