@@ -1,6 +1,6 @@
-# Public-tools v0.0.0.1 — Layer 1 tool catalog
+# Public-tools v0.0.0.1 — standalone tool catalog
 
-Independent tool workspaces for reproducible, repository-related engineering on standard GitHub-hosted runners. Each branch has its own installation manifest. This is a development checkpoint, not an official release or automatic multi-tool installer.
+Independent tool workspaces for reproducible, repository-related engineering on standard GitHub-hosted runners. BNAI is optional; the existing tool branches are retained as an implementation choice. Each branch has its own installation manifest. This is a development checkpoint, not an official release or automatic multi-tool installer.
 
 | Branch | Version | Purpose | Evidence at pinned commit |
 |---|---|---|---|
@@ -14,10 +14,10 @@ Independent tool workspaces for reproducible, repository-related engineering on 
 | [Ruff](https://github.com/vixttha/Public-tools/tree/271be1a661dcb6629814f4a20cba432f75aad2a6) | 0.17.6 | Python linting and formatting | [success](https://github.com/vixttha/Public-tools/actions/runs/48279718098) |
 | [uv](https://github.com/vixttha/Public-tools/tree/7438506052a2a4b56b09fa097a0582de8202e670) | 0.13.13 | Python environments | [success](https://github.com/vixttha/Public-tools/actions/runs/48279875272) |
 | [Pandoc](https://github.com/vixttha/Public-tools/tree/b2ebdcdfb2babae5a620fef30cc0af639d6e56ea) | 3.14 | Document conversion | [success](https://github.com/vixttha/Public-tools/actions/runs/48279908195) |
-| [Provenistem](https://github.com/vixttha/Public-tools/tree/f881d26ac9545799320197cedffb22c8ba2352fe) | 0.0.2.32 | Ideas, features, and project records | not requalified in this expansion |
+| [Provenistem](https://github.com/vixttha/Public-tools/tree/f2f43b4e9a76f3db7d6c12ee69c5315e558f1651) | 0.0.2.32 | Ideas, features, and project records | not requalified in this expansion |
 | [Veraphify](https://github.com/vixttha/Public-tools/tree/24223c54dcb2740dc9047c845d34dbf8caabdfd8) | 0.0.9 preview | Engineering evidence | not requalified in this expansion |
 | [Lydite-Test-Vault](https://github.com/vixttha/Public-tools/tree/6e669db59ae3aa268d412dbd3d68024fc7ced138) | pinned starter | Test organization | not requalified in this expansion |
-| [Code-Stack](https://github.com/vixttha/Public-tools/tree/16e8b42ae301d4eeca784135ba8cb7b2f286cc16) | 0.0.3.4 | Technology and structure analysis | [Ubuntu passed; Windows pending](https://github.com/vixttha/Public-tools/actions/runs/48281110747) |
+| [Code-Stack](https://github.com/vixttha/Public-tools/tree/16e8b42ae301d4eeca784135ba8cb7b2f286cc16) | 0.0.3.4 | Technology and structure analysis | [Ubuntu and Windows passed](https://github.com/vixttha/Public-tools/actions/runs/48281110747) |
 
 ## Use
 
@@ -26,3 +26,47 @@ Clone the individual branch or inspect its pinned installation manifest. For the
 No private inputs or credentials in public branches, logs or artifacts. Upstream licenses and notices apply. GitHub Actions usage must be related to the production, testing, deployment or publication of the associated software project. Standard public runner use is free subject to GitHub terms and limits. This catalog does not make private-project jobs free or turn GitHub into a general compute service.
 
 README HQ remains pending upstream distribution/authorization reconciliation. Code Stack is a scoped owner-authorized installation, not an official distribution or general redistribution grant. No unrelated tool branch or main is changed by this catalog.
+
+## Product direction and software classification
+
+The owner-approved product vision and three pillars are recorded in [Provenistem](https://github.com/vixttha/Public-tools/tree/f2f43b4e9a76f3db7d6c12ee69c5315e558f1651). The default-branch bootstrap and Workspace are design work, not delivered functionality. The current catalog retains 14 installed tools, classifies each by primary and optional secondary categories, capability tags and software kind, and separates 16 future candidates from installed software. README HQ remains separately pending authorization. The initial category vocabulary is extensible; the actual dynamic registry and extension engine are not implemented yet.
+
+| Installed tool | Primary category | Secondary categories |
+|---|---|---|
+| OpenClaw | AI agents and runtimes | Runtime and package management |
+| Graphify | Code intelligence | Architecture visualization |
+| Ripgrep | Code intelligence | — |
+| jq | Data processing | — |
+| ast-grep | Code intelligence | Static analysis |
+| ShellCheck | Static analysis | Workflow engineering |
+| Actionlint | Workflow engineering | Static analysis |
+| Ruff | Static analysis | Code intelligence |
+| uv | Runtime and package management | — |
+| Pandoc | Documentation | Data processing |
+| Provenistem | Project records | Documentation |
+| Veraphify | Engineering evidence | Test engineering |
+| Lydite-Test-Vault | Test engineering | Engineering evidence |
+| Code-Stack | Technology intelligence | Code intelligence |
+
+### Candidate software — not installed
+
+| Candidate | Primary category |
+|---|---|
+| Semgrep | Security analysis |
+| Trivy | Security analysis |
+| Gitleaks | Security analysis |
+| Playwright | Browser engineering |
+| Difftastic | Code intelligence |
+| Tree-sitter | Code intelligence |
+| SQLite | Data processing |
+| FFmpeg | Multimedia |
+| ImageMagick | Image processing |
+| Blender | 3D engineering |
+| Graphviz | Architecture visualization |
+| Mermaid CLI | Architecture visualization |
+| Hyperfine | Performance analysis |
+| pytest | Test engineering |
+| MkDocs | Documentation |
+| Open Bot | AI agents and runtimes |
+
+Open Bot is tentatively associated with [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot); exact identity is unconfirmed. No executable installation or runtime compatibility is asserted. All candidate classification is preliminary.

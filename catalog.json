@@ -9,7 +9,20 @@
       "commit": "10d3e82b0813b5482d0e31319bd897cedd4d1198",
       "run_id": 48279968602,
       "outcome": "success",
-      "purpose": "AI runtime installation and version probe"
+      "purpose": "AI runtime installation and version probe",
+      "classification": {
+        "primary": "ai-agents",
+        "secondary": [
+          "runtime-management"
+        ],
+        "tags": [
+          "agent-runtime",
+          "cli"
+        ],
+        "kind": "runtime"
+      },
+      "verification_scope": "startup-only",
+      "lifecycle": "installed"
     },
     {
       "branch": "Graphify",
@@ -17,7 +30,20 @@
       "commit": "d15220392483a04dfcd703101e10b8ab3301186b",
       "run_id": 48279815397,
       "outcome": "success",
-      "purpose": "Offline code knowledge graph"
+      "purpose": "Offline code knowledge graph",
+      "classification": {
+        "primary": "code-intelligence",
+        "secondary": [
+          "architecture-visualization"
+        ],
+        "tags": [
+          "code-graph",
+          "offline-extraction"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "Ripgrep",
@@ -25,7 +51,18 @@
       "commit": "2b2d260948a7f1a1554474bbdc841ea873dd9568",
       "run_id": 48279558546,
       "outcome": "success",
-      "purpose": "Source search"
+      "purpose": "Source search",
+      "classification": {
+        "primary": "code-intelligence",
+        "secondary": [],
+        "tags": [
+          "text-search",
+          "source-search"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "jq",
@@ -33,7 +70,18 @@
       "commit": "c6955fb7334db2417f7c8200500fbffab1194007",
       "run_id": 48279580824,
       "outcome": "success",
-      "purpose": "JSON processing"
+      "purpose": "JSON processing",
+      "classification": {
+        "primary": "data-processing",
+        "secondary": [],
+        "tags": [
+          "json-query",
+          "json-transform"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "ast-grep",
@@ -41,7 +89,20 @@
       "commit": "2ccfbb87b9e8b3faf6e690b728e036bf138d30ea",
       "run_id": 48279613436,
       "outcome": "success",
-      "purpose": "Syntax-aware code search"
+      "purpose": "Syntax-aware code search",
+      "classification": {
+        "primary": "code-intelligence",
+        "secondary": [
+          "static-analysis"
+        ],
+        "tags": [
+          "syntax-search",
+          "ast-analysis"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "ShellCheck",
@@ -49,7 +110,19 @@
       "commit": "efc5c83073d82562575d8c6fdf3b45f09da8d4e0",
       "run_id": 48279979299,
       "outcome": "success",
-      "purpose": "Shell static analysis"
+      "purpose": "Shell static analysis",
+      "classification": {
+        "primary": "static-analysis",
+        "secondary": [
+          "workflow-engineering"
+        ],
+        "tags": [
+          "shell-lint"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "Actionlint",
@@ -57,7 +130,19 @@
       "commit": "2f65750ba04bdd6a7007e636c05dc77c564dae46",
       "run_id": 48279694793,
       "outcome": "success",
-      "purpose": "Workflow validation"
+      "purpose": "Workflow validation",
+      "classification": {
+        "primary": "workflow-engineering",
+        "secondary": [
+          "static-analysis"
+        ],
+        "tags": [
+          "github-actions-lint"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "Ruff",
@@ -65,7 +150,20 @@
       "commit": "271be1a661dcb6629814f4a20cba432f75aad2a6",
       "run_id": 48279718098,
       "outcome": "success",
-      "purpose": "Python linting and formatting"
+      "purpose": "Python linting and formatting",
+      "classification": {
+        "primary": "static-analysis",
+        "secondary": [
+          "code-intelligence"
+        ],
+        "tags": [
+          "python-lint",
+          "python-format"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "uv",
@@ -73,7 +171,18 @@
       "commit": "7438506052a2a4b56b09fa097a0582de8202e670",
       "run_id": 48279875272,
       "outcome": "success",
-      "purpose": "Python environments"
+      "purpose": "Python environments",
+      "classification": {
+        "primary": "runtime-management",
+        "secondary": [],
+        "tags": [
+          "python-environment",
+          "dependency-management"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "Pandoc",
@@ -81,15 +190,42 @@
       "commit": "b2ebdcdfb2babae5a620fef30cc0af639d6e56ea",
       "run_id": 48279908195,
       "outcome": "success",
-      "purpose": "Document conversion"
+      "purpose": "Document conversion",
+      "classification": {
+        "primary": "documentation",
+        "secondary": [
+          "data-processing"
+        ],
+        "tags": [
+          "document-conversion"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "synthetic-smoke",
+      "lifecycle": "installed"
     },
     {
       "branch": "Provenistem",
       "version": "0.0.2.32",
-      "commit": "f881d26ac9545799320197cedffb22c8ba2352fe",
+      "commit": "f2f43b4e9a76f3db7d6c12ee69c5315e558f1651",
       "run_id": null,
-      "outcome": "not requalified in this expansion",
-      "purpose": "Ideas, features, and project records"
+      "outcome": "package integrity and recorded blank-host validation; populated catalog check tracked separately",
+      "purpose": "Ideas, features, and project records",
+      "classification": {
+        "primary": "project-records",
+        "secondary": [
+          "documentation"
+        ],
+        "tags": [
+          "idea-tracking",
+          "feature-tracking",
+          "catalog-validation"
+        ],
+        "kind": "library"
+      },
+      "verification_scope": "recorded-package-validation",
+      "lifecycle": "installed",
+      "catalog_validation_run_id": 48308773981
     },
     {
       "branch": "Veraphify",
@@ -97,7 +233,19 @@
       "commit": "24223c54dcb2740dc9047c845d34dbf8caabdfd8",
       "run_id": null,
       "outcome": "not requalified in this expansion",
-      "purpose": "Engineering evidence"
+      "purpose": "Engineering evidence",
+      "classification": {
+        "primary": "engineering-evidence",
+        "secondary": [
+          "test-engineering"
+        ],
+        "tags": [
+          "evidence-review"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "runtime-pending",
+      "lifecycle": "installed"
     },
     {
       "branch": "Lydite-Test-Vault",
@@ -105,26 +253,418 @@
       "commit": "6e669db59ae3aa268d412dbd3d68024fc7ced138",
       "run_id": null,
       "outcome": "not requalified in this expansion",
-      "purpose": "Test organization"
+      "purpose": "Test organization",
+      "classification": {
+        "primary": "test-engineering",
+        "secondary": [
+          "engineering-evidence"
+        ],
+        "tags": [
+          "test-organization"
+        ],
+        "kind": "template"
+      },
+      "verification_scope": "runtime-pending",
+      "lifecycle": "installed"
     },
     {
       "branch": "Code-Stack",
       "version": "0.0.3.4",
       "commit": "16e8b42ae301d4eeca784135ba8cb7b2f286cc16",
       "run_id": 48281110747,
-      "outcome": "Ubuntu passed; Windows pending",
+      "outcome": "success",
       "purpose": "Technology and structure analysis",
       "verification": {
         "ubuntu": "success",
-        "windows": "in_progress",
+        "windows": "success",
         "source_commit": "4a94d861e99355f4bc6f809a4190a933b532c65b",
         "portable_files": 30,
         "native_regressions_per_successful_os": 51,
         "authorization": "Scoped owner installation; not official distribution"
-      }
+      },
+      "classification": {
+        "primary": "technology-intelligence",
+        "secondary": [
+          "code-intelligence"
+        ],
+        "tags": [
+          "technology-discovery",
+          "repository-analysis"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "regression-and-synthetic-cli",
+      "lifecycle": "installed"
     }
   ],
   "pending": [
     "README HQ"
-  ]
+  ],
+  "classification": {
+    "version": 1,
+    "description": "Project-owned initial extensible vocabulary; classification is metadata, not proof of executable capability. No fixed category enum or core tool-count cap is intended.",
+    "categories": [
+      {
+        "id": "project-records",
+        "label": "Project records"
+      },
+      {
+        "id": "engineering-evidence",
+        "label": "Engineering evidence"
+      },
+      {
+        "id": "test-engineering",
+        "label": "Test engineering"
+      },
+      {
+        "id": "technology-intelligence",
+        "label": "Technology intelligence"
+      },
+      {
+        "id": "ai-agents",
+        "label": "AI agents and runtimes"
+      },
+      {
+        "id": "code-intelligence",
+        "label": "Code intelligence"
+      },
+      {
+        "id": "data-processing",
+        "label": "Data processing"
+      },
+      {
+        "id": "static-analysis",
+        "label": "Static analysis"
+      },
+      {
+        "id": "workflow-engineering",
+        "label": "Workflow engineering"
+      },
+      {
+        "id": "runtime-management",
+        "label": "Runtime and package management"
+      },
+      {
+        "id": "documentation",
+        "label": "Documentation"
+      },
+      {
+        "id": "security",
+        "label": "Security analysis"
+      },
+      {
+        "id": "browser-engineering",
+        "label": "Browser engineering"
+      },
+      {
+        "id": "performance",
+        "label": "Performance analysis"
+      },
+      {
+        "id": "architecture-visualization",
+        "label": "Architecture visualization"
+      },
+      {
+        "id": "image-processing",
+        "label": "Image processing"
+      },
+      {
+        "id": "multimedia",
+        "label": "Multimedia"
+      },
+      {
+        "id": "3d-engineering",
+        "label": "3D engineering"
+      },
+      {
+        "id": "hardware-engineering",
+        "label": "Hardware engineering"
+      },
+      {
+        "id": "custom",
+        "label": "Custom"
+      },
+      {
+        "id": "uncategorized",
+        "label": "Uncategorized"
+      }
+    ],
+    "rules": [
+      "Stable primary category, optional secondary categories and capability tags.",
+      "Custom categories permitted; no core release required by proposed design.",
+      "Candidate entries are not installed; kind and tags are preliminary.",
+      "Runtime, license and authorization independently verified before execution."
+    ]
+  },
+  "candidates": [
+    {
+      "id": "semgrep",
+      "name": "Semgrep",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "security",
+        "secondary": [
+          "static-analysis"
+        ],
+        "tags": [
+          "source-security-scan"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "trivy",
+      "name": "Trivy",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "security",
+        "secondary": [],
+        "tags": [
+          "vulnerability-scan"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "gitleaks",
+      "name": "Gitleaks",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "security",
+        "secondary": [],
+        "tags": [
+          "secret-detection"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "browser-engineering",
+        "secondary": [
+          "test-engineering"
+        ],
+        "tags": [
+          "browser-testing"
+        ],
+        "kind": "library"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "difftastic",
+      "name": "Difftastic",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "code-intelligence",
+        "secondary": [],
+        "tags": [
+          "structural-diff"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "tree-sitter",
+      "name": "Tree-sitter",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "code-intelligence",
+        "secondary": [],
+        "tags": [
+          "syntax-parsing"
+        ],
+        "kind": "library"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "data-processing",
+        "secondary": [],
+        "tags": [
+          "sql",
+          "embedded-database"
+        ],
+        "kind": "library"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "multimedia",
+        "secondary": [],
+        "tags": [
+          "media-conversion"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "imagemagick",
+      "name": "ImageMagick",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "image-processing",
+        "secondary": [],
+        "tags": [
+          "image-conversion"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "3d-engineering",
+        "secondary": [
+          "image-processing"
+        ],
+        "tags": [
+          "3d-modeling",
+          "rendering"
+        ],
+        "kind": "desktop"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "graphviz",
+      "name": "Graphviz",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "architecture-visualization",
+        "secondary": [
+          "documentation"
+        ],
+        "tags": [
+          "graph-rendering"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "mermaid-cli",
+      "name": "Mermaid CLI",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "architecture-visualization",
+        "secondary": [
+          "documentation"
+        ],
+        "tags": [
+          "diagram-rendering"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "hyperfine",
+      "name": "Hyperfine",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "performance",
+        "secondary": [],
+        "tags": [
+          "benchmarking"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "pytest",
+      "name": "pytest",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "test-engineering",
+        "secondary": [],
+        "tags": [
+          "python-testing"
+        ],
+        "kind": "library"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "mkdocs",
+      "name": "MkDocs",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "documentation",
+        "secondary": [],
+        "tags": [
+          "documentation-site"
+        ],
+        "kind": "cli"
+      },
+      "verification_scope": "unverified"
+    },
+    {
+      "id": "open-bot",
+      "name": "Open Bot",
+      "lifecycle": "candidate",
+      "classification": {
+        "primary": "ai-agents",
+        "secondary": [
+          "browser-engineering"
+        ],
+        "tags": [
+          "agent-workspace",
+          "agent-runtime"
+        ],
+        "kind": "service"
+      },
+      "verification_scope": "unverified",
+      "source_candidate": "https://github.com/CopilotKit/OpenBot",
+      "identity_status": "unconfirmed; multiple projects share this name",
+      "installation_status": "not installed",
+      "notes": "Owner requested Open Bot addition; likely open.bot by CopilotKit, pending exact identity and runtime/license review. No persistent service execution on hosted runners."
+    }
+  ],
+  "pending_classification": [
+    {
+      "name": "README HQ",
+      "classification": {
+        "primary": "documentation",
+        "secondary": [],
+        "tags": [
+          "readme-design"
+        ],
+        "kind": "library"
+      },
+      "lifecycle": "pending-authorization"
+    }
+  ],
+  "product_identity": {
+    "status": "owner-approved direction",
+    "provenistem_ref": "f2f43b4e9a76f3db7d6c12ee69c5315e558f1651",
+    "master_idea": "IDEA-000001",
+    "pillars": [
+      "Extensible Universal Tool Library",
+      "Engineering Workspace and Execution",
+      "Universal Human and Agent Adoption"
+    ],
+    "standalone": true,
+    "bnai_required": false
+  }
 }
