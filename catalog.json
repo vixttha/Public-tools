@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "version": "v0.0.0.1",
+  "layer": 1,
+  "tools": [
+    {
+      "branch": "OpenClaw",
+      "version": "2026.12.6",
+      "commit": "10d3e82b0813b5482d0e31319bd897cedd4d1198",
+      "run_id": 48279968602,
+      "outcome": "success",
+      "purpose": "AI runtime installation and version probe"
+    },
+    {
+      "branch": "Graphify",
+      "version": "0.9.129",
+      "commit": "d15220392483a04dfcd703101e10b8ab3301186b",
+      "run_id": 48279815397,
+      "outcome": "success",
+      "purpose": "Offline code knowledge graph"
+    },
+    {
+      "branch": "Ripgrep",
+      "version": "16.0.0",
+      "commit": "2b2d260948a7f1a1554474bbdc841ea873dd9568",
+      "run_id": 48279558546,
+      "outcome": "success",
+      "purpose": "Source search"
+    },
+    {
+      "branch": "jq",
+      "version": "1.8.2",
+      "commit": "c6955fb7334db2417f7c8200500fbffab1194007",
+      "run_id": 48279580824,
+      "outcome": "success",
+      "purpose": "JSON processing"
+    },
+    {
+      "branch": "ast-grep",
+      "version": "0.51.3",
+      "commit": "2ccfbb87b9e8b3faf6e690b728e036bf138d30ea",
+      "run_id": 48279613436,
+      "outcome": "success",
+      "purpose": "Syntax-aware code search"
+    },
+    {
+      "branch": "ShellCheck",
+      "version": "0.12.0",
+      "commit": "efc5c83073d82562575d8c6fdf3b45f09da8d4e0",
+      "run_id": 48279979299,
+      "outcome": "success",
+      "purpose": "Shell static analysis"
+    },
+    {
+      "branch": "Actionlint",
+      "version": "1.7.12",
+      "commit": "2f65750ba04bdd6a7007e636c05dc77c564dae46",
+      "run_id": 48279694793,
+      "outcome": "success",
+      "purpose": "Workflow validation"
+    },
+    {
+      "branch": "Ruff",
+      "version": "0.17.6",
+      "commit": "271be1a661dcb6629814f4a20cba432f75aad2a6",
+      "run_id": 48279718098,
+      "outcome": "success",
+      "purpose": "Python linting and formatting"
+    },
+    {
+      "branch": "uv",
+      "version": "0.13.13",
+      "commit": "7438506052a2a4b56b09fa097a0582de8202e670",
+      "run_id": 48279875272,
+      "outcome": "success",
+      "purpose": "Python environments"
+    },
+    {
+      "branch": "Pandoc",
+      "version": "3.14",
+      "commit": "b2ebdcdfb2babae5a620fef30cc0af639d6e56ea",
+      "run_id": 48279908195,
+      "outcome": "success",
+      "purpose": "Document conversion"
+    },
+    {
+      "branch": "Provenistem",
+      "version": "0.0.2.32",
+      "commit": "f881d26ac9545799320197cedffb22c8ba2352fe",
+      "run_id": null,
+      "outcome": "not requalified in this expansion",
+      "purpose": "Ideas, features, and project records"
+    },
+    {
+      "branch": "Veraphify",
+      "version": "0.0.9 preview",
+      "commit": "24223c54dcb2740dc9047c845d34dbf8caabdfd8",
+      "run_id": null,
+      "outcome": "not requalified in this expansion",
+      "purpose": "Engineering evidence"
+    },
+    {
+      "branch": "Lydite-Test-Vault",
+      "version": "pinned starter",
+      "commit": "6e669db59ae3aa268d412dbd3d68024fc7ced138",
+      "run_id": null,
+      "outcome": "not requalified in this expansion",
+      "purpose": "Test organization"
+    }
+  ],
+  "pending": [
+    "README HQ",
+    "Code Stack"
+  ]
+}
