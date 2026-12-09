@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "layer": 1,
+  "tool": "OpenClaw",
+  "version": "2026.12.6",
+  "source_repository": "openclaw/openclaw",
+  "source_commit": "d2bdde99bd3e4ff2907e70c001901982f83492ce",
+  "distribution": "openclaw@2026.12.6",
+  "license": "MIT",
+  "target_repository": "vixttha/Public-tools",
+  "target_branch": "OpenClaw",
+  "entrypoint": "smoke.sh",
+  "profile": "Ubuntu 24.04, isolated temporary install; exact top-level package version; transitive dependencies resolved at install",
+  "state": "No credentials or adopter state"
+}
