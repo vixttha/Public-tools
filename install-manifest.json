@@ -1,18 +1,23 @@
 {
   "schema": 1,
   "tool": "Provenistem",
-  "version": "v0.0.2.31",
+  "version": "v0.0.2.32",
   "source_repository": "vixttha/Provenistem",
-  "source_commit": "e7b82f8bed195b177ee0f447acdda0aee3e2ac37",
-  "source_release": "https://github.com/vixttha/Provenistem/releases/tag/v0.0.2.31",
+  "source_commit": "9e0308b01b1276869eeb3021b748da3677ff4ce5",
+  "source_release": "https://github.com/vixttha/Provenistem/releases/tag/v0.0.2.32",
   "target_repository": "vixttha/Public-tools",
   "target_branch": "Provenistem",
   "profile": "full",
-  "source_manifest_sha256": "aaff78cd64e26a845e58582f3e4aec11a800a4d72348685f8dba919f3f8274ce",
+  "source_manifest_sha256": "c1a5ce5626d35bac75690944dcd61399c28aa490747bf36bd52334f75d556c84",
   "files": [
     {
+      "path": "DISTRIBUTION-MANIFEST.json",
+      "blob": "f595d7e47598cae637dd02167ea97c131889acf2",
+      "mode": "100644"
+    },
+    {
       "path": "LIBRARY-AGENT-GUIDE.md",
-      "blob": "1547097f316e69310a92349da08d2dbc1fb6e301",
+      "blob": "6c804a2c94cdfcfff2b27839d2eb71df70c9fa97",
       "mode": "100644"
     },
     {
@@ -37,12 +42,12 @@
     },
     {
       "path": "README.md",
-      "blob": "10701c410938f4394ee62c608359ffc3e90632ec",
+      "blob": "7d2db17ee86b6805917a0ea67198b7de4f0a5532",
       "mode": "100644"
     },
     {
       "path": "docs/ADOPTION.md",
-      "blob": "d6e6b65b2e8c6df30f0a5bbf0d6313a719e45ac2",
+      "blob": "e13262a0895f7f8ff7930796398f81994b1a8686",
       "mode": "100644"
     },
     {
@@ -167,7 +172,7 @@
     },
     {
       "path": "tools/adopter.py",
-      "blob": "8dfe70e570c28f1b4591212f847a980697559d8b",
+      "blob": "61ccb1cbac9713f75793e72a282cff3a4059967a",
       "mode": "100644"
     },
     {
@@ -179,12 +184,7 @@
       "path": "tools/license_guard.py",
       "blob": "7aff9c547bc2a8c529346a5ada90b538ba9480cb",
       "mode": "100644"
-    },
-    {
-      "path": "DISTRIBUTION-MANIFEST.json",
-      "blob": "e2ac00b3fd9dfbdf3c5e17c9e7c26d19549629ed",
-      "mode": "100644"
     }
   ],
-  "verification": "All selected Git blobs recreated with identical SHA; runner verification pending."
+  "verification": "Exact published Full bytes and blank host validation passed; original installation manifest preserved."
 }
