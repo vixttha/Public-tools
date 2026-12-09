@@ -1,0 +1,9 @@
+# Public-tools installation — Code Stack v0.0.3.4
+
+BNAI Layer 1 persistent tool branch. Source: https://github.com/vixttha/Code-Stack/tree/4a94d861e99355f4bc6f809a4190a933b532c65b (integrated main and version snapshot; upstream qualification https://github.com/vixttha/Code-Stack/actions/runs/46899405965). Target baseline: e7820bcc66085abfd63ec519052b09e2c1adb269 on Public-tools main.
+
+Authorization: the owner explicitly approved this exact version for the dedicated public Code-Stack branch in Public-tools, including portable file copying and ordinary public Ubuntu/Windows verification. This is a scoped owner installation, to the extent of rights held, not an official upstream distribution, general redistribution grant, or alteration of the upstream license. No official GitHub release asset was available at installation. The proposed general supplemental grant in NOTICE.md remains pending. Third-party and prior MIT rights remain unchanged. Downstream copying or reuse is subject to applicable rights and separate permission where needed. No upstream publication or changes authorized.
+
+Inventory: all 30 portable source files (exact Git blob/mode identities recorded in install-manifest.json), excluding upstream developer CI. Only four target-owned installation and test files added. No copied project records, reviews, receipts or state. The skill file is preserved as package material; no Layer 2–5 activation or separate agent.
+
+Run the target-owned workflow or python verification/check_install.py from a clean committed checkout (Python 3.12, Git). Native source-only checks replay unchanged against a temporary clean payload fixture; the installed CLI is also tested against a synthetic repository. No real target code executes. No foreign state or credentials. Consult actual workflow results for verification. Use a separate authorized public-safe checkout for real reviews. No automatic upgrades or merges.
