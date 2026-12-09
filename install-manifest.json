@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "layer": 1,
+  "tool": "Graphify",
+  "version": "0.9.129",
+  "source_repository": "Graphify-Labs/graphify",
+  "source_commit": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
+  "distribution": "graphifyy==0.9.129",
+  "license": "Apache-2.0; preserve MIT legacy notice and NOTICE",
+  "target_repository": "vixttha/Public-tools",
+  "target_branch": "Graphify",
+  "entrypoint": "smoke.sh",
+  "profile": "Ubuntu 24.04, isolated temporary install; exact top-level package version; transitive dependencies resolved at install",
+  "state": "No credentials or adopter state"
+}
